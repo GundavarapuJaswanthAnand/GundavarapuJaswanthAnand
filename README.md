@@ -1,94 +1,24 @@
-# Hi, I'm Anand 👋
+# Jaswanth Anand — Personal Portfolio
 
-### Computer Science Engineering Student | Aspiring Software Development Engineer
+A responsive, dark-modern personal portfolio starter built with plain HTML, CSS, and JavaScript.
 
-Welcome to my GitHub profile!
+## Run locally
+1. Download and unzip this project.
+2. Open `index.html` in a browser.
 
-I am a student who enjoys learning new things, exploring different interests, and improving myself. I am interested in technology, creativity, and discovering new ideas. I like keeping an open mind, taking on new challenges, and gaining new experiences. I believe in working towards my goals and becoming a better person every day.
+## Personalize before publishing
+Search `index.html` for the following placeholders and replace them:
+- `your.email@example.com` — your public contact email
+- `https://github.com/` — your GitHub profile and project repository URLs
+- `https://www.linkedin.com/` — your LinkedIn profile URL
+- `[Add your college / university]` and `[Add your study period]`
+- Starter skill tags and project descriptions — keep only skills you actually know and add your real projects.
 
----
+## Publish with GitHub Pages
+1. Create a public GitHub repository named `yourusername.github.io` (replace with your exact GitHub username).
+2. Upload `index.html`, `style.css`, `script.js`, and this README to the repository root.
+3. In the repository, open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+5. After GitHub Pages finishes publishing, visit `https://yourusername.github.io`.
 
-## 🎓 Education
-
-**SRM Institute of Science and Technology**
-
-- Degree: B.Tech
-- Branch: Computer Science and Engineering
-- Duration: 2023 – 2027
-
----
-
-## 💻 Technical Skills
-
-**Programming Languages**
-- Java
-- Python
-- C
-- C++
-
-**Web Technologies**
-- HTML
-- CSS
-- JavaScript
-
-**Frameworks**
-- React
-- Spring Boot
-
-**API**
-- REST API
-
-**Databases**
-- MySQL
-- MongoDB
-
-**Developer Tools**
-- Git
-- GitHub
-- Visual Studio Code
-
-**Proficiency Level:** Intermediate
-
----
-
-## 🚀 Current Project
-
-### AI-Based Recycling & Waste Management
-
-I am currently working on a research-based major project focused on AI-based recycling and waste management.
-
-*Project status: In progress.*
-
----
-
-## 🎯 Career Objective
-
-Aspiring to become a Software Development Engineer and explore opportunities in the technology and IT industry.
-
-Interested in:
-- Internships
-- Full-time opportunities
-- Collaborations
-- Open-source contributions
-
----
-
-## 🌟 Strengths
-
-- Problem Solving
-- Teamwork
-- Communication
-- Leadership
-
----
-
-## 📫 Contact
-
-- Email: jg6676@srmist.edu.in
-- Location: India
-
----
-
-### Always Learning. Always Improving.
-
-Thanks for visiting my profile!
+The website is not deployed yet. This folder contains the editable source files.
